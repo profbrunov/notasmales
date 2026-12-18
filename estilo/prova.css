@@ -1,0 +1,26 @@
+/* Camadas de prova */
+.selo{display:inline-block;font:700 .66rem/1 var(--ui);padding:3px 4px 2px;border-radius:3px;border:1px solid currentColor;vertical-align:.14em;margin-left:3px;letter-spacing:.03em;white-space:nowrap;text-decoration:none}
+.selo i{font-style:normal;font-weight:400;opacity:.75}
+a.selo:hover{background:var(--claro)}
+.sA{background:var(--verde);color:var(--papel);border-color:var(--verde)}a.sA:hover{background:var(--verde);opacity:.85}
+.sB{color:var(--verde)}.sC{color:var(--k1)}.sD{color:var(--k4)}.sE{color:var(--k5)}.sF{color:var(--k6)}
+.sx{background:var(--cola2);color:var(--cola);border-color:var(--cola)}
+.comp{list-style:none;margin:.3em 0 .55em;padding:1px 0 1px 13px!important;border-left:2px solid var(--linha);font-size:.95em}
+.comp li{margin:.25em 0}.comp b{font:700 .74rem var(--ui);text-transform:uppercase;letter-spacing:.05em;margin-right:2px}
+.r-confirms>b{color:var(--verde)}.r-contradicts>b{color:var(--cola)}.r-adds>b{color:var(--k1)}.r-qualifies>b{color:var(--k4)}.r-repeats>b,.r-not>b{color:var(--k6)}
+.cam{font:500 .8rem var(--ui);color:var(--tinta2);margin-right:3px}.cam::after{content:":"}
+.via{font:500 .78rem var(--ui);color:var(--tinta2);white-space:nowrap}
+.pistas{margin:.2em 0 .5em 13px;font:400 .95rem var(--ui)}.pistas summary{cursor:pointer;color:var(--tinta2)}
+.prova-res{font:400 1rem/1.7 var(--ui);color:var(--tinta2);margin:.2em 0 1em}
+.diverg{border:1px solid var(--cola);border-left-width:4px;border-radius:4px;padding:0 18px 6px;margin-top:26px}
+.diverg h3{border-top:0!important;padding-top:12px!important}
+.offline{margin:0;padding:7px 16px;text-align:center;font:500 .92rem var(--ui);background:var(--cola2);color:var(--tinta)}
+.barras{margin:1em 0 1.4em;font-family:var(--ui)}.barras .rot{font-size:.95rem;color:var(--tinta2);margin:.7em 0 .25em}
+.barra{display:flex;height:30px;border-radius:3px;overflow:hidden;gap:2px}
+.barra span{display:flex;align-items:center;justify-content:center;font:700 .82rem var(--ui);color:#fff;min-width:0;overflow:hidden;white-space:nowrap}
+.bA{background:#14563a}.bB{background:#3f9a72}.bC{background:#2b5fc0}.bD{background:#b9770e}.bE{background:#7b4fc0}.bF{background:#66708a}
+.leg{display:flex;flex-wrap:wrap;gap:6px 18px;font:400 .95rem var(--ui);margin:.6em 0 0;padding:0;list-style:none}
+.leg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.casos li{margin:.7em 0}.dvg li{margin:.9em 0}
+.vmais summary{cursor:pointer;font:500 1rem var(--ui);color:var(--indigo2);margin:.3em 0}
+.tprova{margin:1em 0 1.2em}.tprova th,.tprova td{padding:8px 12px 8px 0}.tprova thead th{border-bottom:2px solid var(--tinta)}
